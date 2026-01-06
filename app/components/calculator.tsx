@@ -77,7 +77,8 @@ export const Calculator = () => {
                   setFirstValue,
                   displayValue,
                   operator,
-                  firstValue
+                  firstValue,
+                  btn.key
                 )}
               />
             </View>

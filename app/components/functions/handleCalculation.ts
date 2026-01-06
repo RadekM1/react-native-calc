@@ -8,19 +8,18 @@ export const handleCalculation = (
 ) => {
     const num1 = parseFloat(firstValue);
     const num2 = parseFloat(displayValue);
+    let result;
 
-    if (operator === "+") {
-      setDisplayValue((num1 + num2).toString());
-    } else if (operator === "-") {
-      setDisplayValue((num1 - num2).toString());
-    } else if (operator === "*") {
-      setDisplayValue((num1 * num2).toString());
-    } else if (operator === "/") {
-      setDisplayValue((num1 / num2).toString());
-    } else if (operator === "%") {
-      setDisplayValue((num1 % num2).toString());
+    switch (operator) {
+      case "+" : result = num1 + num2;break;
+      case "-" : result = num1 - num2;break;
+      case "*" : result = num1 * num2;break;
+      case "÷" : result = num1 / num2;break;
+      case "%" : result = num1 / num2;break;
+      default: break;
     }
 
+    setDisplayValue(result?.toString() ?? "")
     setOperator("");
     setFirstValue("");
   };

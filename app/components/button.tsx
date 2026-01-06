@@ -1,6 +1,5 @@
 import React from "react";
 import { StyleSheet, Text, TouchableOpacity } from "react-native";
-import { Colors } from "../utils/colors";
 
 export const Button = ({
   title,
@@ -14,9 +13,9 @@ export const Button = ({
 
   let btnColor = ""
   if(type === "clear") btnColor = "#DE2F43"
-  else if(type === "top") btnColor = "#2B2A2A"
+  else if(type === "top") btnColor = "#3E3737"
   else if(type === "right") btnColor = "#D49022"
-  else if(type === "number") btnColor = "#FFFFFF"
+  else if(type === "number") btnColor = "#1C1919"
 
   return (
     <TouchableOpacity
@@ -31,7 +30,7 @@ export const Button = ({
       <Text
         style={{
           fontSize: 34,
-          color: type == "number" ? Colors.black : Colors.white,
+          color: "#FFFFFF",
         }}
       >
         {title}

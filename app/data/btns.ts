@@ -13,12 +13,12 @@ export const btns: Btn[] = [
   { key: "mod", title: "%", type: "top", action: "handleOperatorInput", value: "%", position: 3 },
 
   
-  { key: "div", title: "÷", type: "right", action: "handleOperatorInput", value: "/", position: 4 },
+  { key: "div", title: "÷", type: "right", action: "handleOperatorInput", value: "÷", position: 4 },
 
   { key: "7", title: "7", type: "number", action: "handleNumberInput", value: "7", position: 5 },
   { key: "8", title: "8", type: "number", action: "handleNumberInput", value: "8", position: 6 },
   { key: "9", title: "9", type: "number", action: "handleNumberInput", value: "9", position: 7 },
-  { key: "mul", title: "x", type: "right", action: "handleOperatorInput", value: "*", position: 8 },
+  { key: "mul", title: "×", type: "right", action: "handleOperatorInput", value: "*", position: 8 },
 
   { key: "6", title: "6", type: "number", action: "handleNumberInput", value: "6", position: 9 },
   { key: "5", title: "5", type: "number", action: "handleNumberInput", value: "5", position: 10 },

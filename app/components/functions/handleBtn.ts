@@ -8,7 +8,8 @@ export const handleBtn = (
     setFirstValue: React.Dispatch<React.SetStateAction<string>>,
     displayValue: string, 
     operator: string, 
-    firstValue: string
+    firstValue: string,
+    key: string
 ) => {
     if (action === "handleClear") {
       setDisplayValue("0");
@@ -31,10 +32,21 @@ export const handleBtn = (
     } 
     
     else if (action === "handleNumberInput") {
+
+      if(key === "dot" && displayValue.includes(".")){
+        return
+      }
+
+      if(displayValue === "0" && key === "dot"){
+        setDisplayValue("0.")
+        return
+      }
+
       if (displayValue !== "0"){
         setDisplayValue(displayValue + (value ?? ""));
         return
       } 
+
       setDisplayValue(value ?? "0");
     } 
     
